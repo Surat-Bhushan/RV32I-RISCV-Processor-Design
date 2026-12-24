@@ -1,39 +1,61 @@
-# Single-Cycle RV32I RISC-V Processor (Verilog HDL)
+# Single-Cycle RV32I RISC-V Processor
 
-A modular 32-bit Harvard-architecture single-cycle RISC-V processor (`rv32i_top` / `rv32i_core`) implemented in Verilog with `rv32i_defines.vh` control/ALU macros, a byte-lane-aware load/store unit (`lsu`), parameterized `1024 x 32` instruction and data memories (`imem`, `dmem`), unit-level testbenches, a Python assembler (`assemble_rv32i.py`), an expected-state generator (`gen_expected.py`), and a self-checking top-level testbench (`rv32i_tb.v`)[cite: 47, 48, 49, 50, 51, 52, 53, 54].
+A 32-bit single-cycle RISC-V processor (RV32I) written in Verilog, with a Harvard memory split, a byte-aligned load/store unit, unit testbenches, a small Python assembler, and four end-to-end verification programs.
 
-## Architecture Overview
+## Specifications
 
-- **Fetch & PC Logic:** `pc_reg` holds the 32-bit PC (`RESET_VECTOR = 32'h0000_0000`); `next_pc` computes `PC + 4`, `PC + imm` (branches and `JAL`), and `(rs1 + imm) & ~1` (`JALR`) with `JALR` highest priority[cite: 48, 51, 52].
-- **Decode & Control:** `control_unit` generates datapath control signals from the 7-bit opcode (`mem_read` is exposed on `rv32i_core` and currently left unconnected in `rv32i_top`)[cite: 48, 49, 51]. `alu_decoder` combines `alu_op`, `funct3`, `funct7_5` (`instr[30]`), and `opcode_5` (`instr[5]`) to drive `alu_ctrl`[cite: 48, 49, 52].
-- **Immediates & Operands:** `imm_gen` decodes I-, S-, B-, U-, and J-type immediates[cite: 49, 52]. `mux2 #(32)` selects `rs1`/`PC` (`alu_src_a`) and `rs2`/`imm` (`alu_src_b`)[cite: 48, 52].
-- **Execution & Branches:** `alu` implements `ADD`, `SUB`, `AND`, `OR`, `XOR`, `SLL` (5-bit `shamt`), `SRL`, `SRA`, `SLT`, `SLTU`, and `ALU_PASS_B`[cite: 49, 52]. `branch_unit` evaluates `BEQ`, `BNE`, `BLT`, `BGE`, `BLTU`, and `BGEU`[cite: 52].
-- **Register File:** `regfile` implements 32 x 32-bit registers with asynchronous reads, synchronous reset, and `x0` hardwired to `0` on reads and writes[cite: 47, 54].
-- **Memory & Writeback:** `lsu` handles `SB`/`SH`/`SW` byte-lane replication and `wstrb` generation plus `LB`/`LH`/`LW`/`LBU`/`LHU` sign/zero extension[cite: 48, 52]. `dmem` (`1024 x 32`, `addr[11:2]`) uses asynchronous reads and clocked byte-strobed writes[cite: 48, 51, 52]. `mux4 #(32)` selects `alu_result`, `load_data`, `pc_plus4`, or `32'd0` for writeback[cite: 48, 52].
+* **ISA & Execution:** RV32I base integer subset (R, I, S, B, U, J formats), single-cycle execution per instruction after synchronous reset to `0x0000_0000`
+* **Memory Organization:** Harvard architecture with separate instruction memory (`imem`) and data memory (`dmem`), each `1024 x 32` words (4 KB)
+* **Registers:** 32 x 32-bit registers (`x0`–`x31`), async reads, sync writes, `x0` hardwired to `0`
+* **ALU Operations:** `ADD`, `SUB`, `AND`, `OR`, `XOR`, `SLL`, `SRL`, `SRA` (signed arithmetic shift), `SLT`, `SLTU`, and `ALU_PASS_B`
+* **Branches & Jumps:** `BEQ`, `BNE`, `BLT`, `BGE`, `BLTU`, `BGEU`, `JAL`, and `JALR` (target masked with `~1`, highest priority)
+* **Load / Store Unit:** `SB`, `SH`, `SW` with byte-lane `wstrb` strobes; `LB`, `LH`, `LW`, `LBU`, `LHU` with sign/zero extension
+* **Hex Loading:** `imem` pre-fills with `NOP` (`0x0000_0013`) and accepts an optional `INIT_FILE` override so you do not need a hardcoded `program.hex` to run tests
 
-## Repository Layout
+## What's in the Repo
 
-- **RTL & Header:** `rv32i_defines.vh`, `rv32i_top.v`, `rv32i_core.v`, `pc_reg.v`, `next_pc.v`, `control_unit.v`, `alu_decoder.v`, `imm_gen.v`, `regfile.v`, `alu.v`, `branch_unit.v`, `lsu.v`, `dmem.v`, `imem.v`, `mux2.v`, `mux4.v`, `adder.v`[cite: 47, 48, 49, 51, 52, 53, 54]
-- **Unit Testbenches:** `alu_decoder_tb.v`, `alu_tb.v`, `branch_unit_tb.v`, `control_unit_tb.v`, `imm_gen_tb.v`, `lsu_tb.v`, `mux_tb.v`, `next_pc_tb.v`, `regfile_tb.v`[cite: 52, 54]
-- **Top-Level Verification:** `rv32i_tb.v`, `run_p1.v`, `run_p2.v`, `run_p3.v`, `run_p4.v`, `run_prog.v`[cite: 50, 54]
-- **Programs & Tooling:** `p1.s`–`p4.s`, `assemble_rv32i.py`, `gen_expected.py`, `program.hex`[cite: 52, 53]
-- **Artifacts:** `rv32i_core_rtl.svg` (RTL schematic export)[cite: 54]
+### Core RTL & Header
+* `rv32i_defines.vh` — Opcodes, immediate selectors, `ALUOP_*`, `RES_*`, and `ALU_*` macros
+* `rv32i_top.v` — Top-level wrapper hooking up the core, `imem`, and `dmem`
+* `rv32i_core.v` — Main datapath and control wiring
+* `pc_reg.v` — Program counter register with sync reset
+* `next_pc.v` — Next-PC logic for `PC + 4`, branches, `JAL`, and `JALR`
+* `control_unit.v` — Main opcode decoder
+* `alu_decoder.v` — Secondary decoder using `alu_op`, `funct3`, `funct7_5`, and `opcode_5`
+* `imm_gen.v` — Immediate extractor and sign extender
+* `regfile.v` — 32-register file with `x0` protection
+* `alu.v` — 32-bit ALU
+* `branch_unit.v` — Signed/unsigned branch comparator
+* `lsu.v` — Byte-lane store strobe and load sign/zero extension unit
+* `dmem.v` — Data memory (async read, sync byte-strobed write)
+* `imem.v` — Instruction memory (`$readmemh` over `NOP`-filled array)
+* `mux2.v`, `mux4.v`, `adder.v` — Parameterized muxes and 32-bit adder
+* 
+### Testbenches & Scripts
+* `rv32i_tb.v` — Self-checking top-level testbench that waits for PC self-stall and checks `regs[0:31]` plus `dmem`[cite: 50]
+* `run_p1.v`–`run_p4.v`, `run_prog.v` — Wrapper modules that bind `rv32i_tb` to specific programs
+* `assemble_rv32i.py` — Minimal Python assembler for `p1.s`–`p4.s`
+* `gen_expected.py` — Generates expected register (`*_regs.hex`) and memory (`*_mem.hex`) dumps
+* `rv32i_core_rtl.svg` — Exported RTL schematic view
+* **Individual module testbenches:** The repo also includes standalone unit testbenches (`alu_decoder_tb.v`, `alu_tb.v`, `branch_unit_tb.v`, `control_unit_tb.v`, `imm_gen_tb.v`, `lsu_tb.v`, `mux_tb.v`, `next_pc_tb.v`, `regfile_tb.v`) to verify each block in isolation before full-core runs
+  
+## Test Programs (P1–P4)
 
-## Instruction Memory & Hex Loading
+* **P1 (`p1.s`):** Stores `10, 20, ..., 100` into `dmem[0..36]`, reads them back with `lw`, and sums them into `x10` (`550` / `0x226`)
+* **P2 (`p2.s`):** Computes `gcd(1071, 462) = 21` (`0x15`) in `x10` using subtraction loops and `blt`
+* **P3 (`p3.s`):** Generates the first 15 Fibonacci words at byte address `0x40` (words `16..30`) and puts `15` in `x10`
+* **P4 (`p4.s`):** Seeds 4 words at `0x000..0x00c`, copies 13 bytes to `0x100` via `lbu`/`sb`, and checks `lb` (`x11`) vs `lbu` (`x12`)
+  
+## How to Run
 
-- `imem` pre-fills all words with `NOP` (`32'h0000_0013`) before `$readmemh(INIT_FILE, mem)`[cite: 51, 52].
-- `rv32i_top` defaults `INIT_FILE` to `""` so programs can be passed via testbench parameters without requiring `program.hex`[cite: 50, 51]. Ensure `imem.v` guards `$readmemh` with `if (INIT_FILE != "")` so empty-init simulations do not error or warn.
-
-## Running Verification
-
-1. Generate hex images and expected dumps:
+1. Assemble the programs and generate expected dumps:
 
 ```bash
 python3 assemble_rv32i.py
 python3 gen_expected.py
 ```
 
-2. Run top-level programs (`p1`–`p4`) with Icarus Verilog (`iverilog` + `vvp`):
+2. Run all four programs with Icarus Verilog (`iverilog` + `vvp`):
 
 ```bash
 for p in p1 p2 p3 p4; do
@@ -45,10 +67,11 @@ for p in p1 p2 p3 p4; do
 done
 ```
 
-3. Run individual module testbenches (`*_tb.v`) standalone against their corresponding RTL module and `rv32i_defines.vh`[cite: 49, 52, 54].
+3. Run a module testbench on its own (example):
 
-## Known Caveats & Next Steps
+```bash
+iverilog -g2012 -Wall -I. -o sim_alu.vvp alu.v alu_tb.v
+vvp sim_alu.vvp
+```
 
-- **`p4.s` constant encoding:** `lui x5, 0x89acd` + `addi x5, x5, -0x211` produces `0x89accdef` due to `addi` sign extension (adjust `lui` to `0x89ace` if `0x89abcdef` is intended).
-- **Control cleanup:** `control_unit` asserts `jump` alongside `jalr` on `OP_JALR` (harmless because `next_pc` masks `jump` with `!jalr`, but clearing `jump` is cleaner)[cite: 48, 52].
-- **Synthesis portability:** `initial` loops and `$readmemh` are simulation/BRAM-inference constructs; add a synchronous load port or target-specific BRAM init for FPGA/ASIC bring-up[cite: 51, 52].
+### If you spot any bugs or have suggestions for improving the RTL or testbenches, please let me know via GitHub issues or at bhushansurat4@gmail.com.
