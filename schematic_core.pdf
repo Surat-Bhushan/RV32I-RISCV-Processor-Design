@@ -1,0 +1,3589 @@
+%PDF-1.4
+1 0 obj
+<<
+  /Title    (rv32i_core)
+  /Author   (Nihar)
+  /Producer (Concept Engineering GmbH)
+  /Creator  (Nlview 6.8.5  2018-01-30 bk=1.4354 VDI=40 GEI=35)
+  /CreationDate (D:20261226102201)
+>>
+endobj
+2 0 obj
+<<
+  /Type     /Catalog
+  /Pages    3 0 R
+  /Outlines 7 0 R
+  /PageMode /UseThumbs
+  /ViewerPreferences << /DisplayDocTitle true >>
+>>
+endobj
+4 0 obj
+<<
+  /Type     /Font
+  /Subtype  /Type1
+  /Name     /F1
+  /BaseFont /Helvetica
+  /Encoding /MacRomanEncoding
+>>
+endobj
+5 0 obj
+<<
+  /ExtGState  6 0 R
+  /Font       << /F1 4 0 R >>
+  /ColorSpace << /PCS [/Pattern /DeviceRGB] >>
+  /Pattern    8 0 R
+  /XObject    9 0 R
+>>
+endobj
+%
+% Nlview page 1
+% (user space scaling 0.191172)
+%
+10 0 obj
+<<
+  /Type      /Page
+  /Parent    3 0 R
+  /Resources 5 0 R
+  /Contents  11 0 R
+  /MediaBox  [0 0 612 792]
+  /Rotate    0
+>>
+endobj
+11 0 obj
+<<
+  /Length 25743
+>>
+stream
+1 0 0 1 0 297.422 cm
+1 0 0 1 28.8 28.8 cm
+0.191172 0 0 -0.191172 0 0 cm
+1 0 0 1 0 -730 cm
+0 0 2900 730 re
+W n
+/GS gs
+1 0 0 1 157 0 cm
+q
+1.000 1.000 1.000 rg
+/GSa0 gs
+-157 0 2900 731 re
+f
+Q
+[] 0 d
+3 w
+0.000 0.000 0.000 RG
+/GSA0 gs
+0 210 m
+-7 217 l
+-21 217 l
+-21 203 l
+-7 203 l
+h S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 -25 210 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-52.692 -4.308 Td
+(instr[31:0]) Tj
+ET
+Q
+1 w
+0 460 m
+-7 467 l
+-21 467 l
+-21 453 l
+-7 453 l
+h S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 -25 460 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-14.664 -4.308 Td
+(clk) Tj
+ET
+Q
+0 480 m
+-7 487 l
+-21 487 l
+-21 473 l
+-7 473 l
+h S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 -25 480 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-13.332 -4.308 Td
+(rst) Tj
+ET
+Q
+3 w
+0 680 m
+-7 687 l
+-21 687 l
+-21 673 l
+-7 673 l
+h S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 -25 680 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-90.708 -4.308 Td
+(mem_rdata[31:0]) Tj
+ET
+Q
+q
+0.875 0.922 0.973 rg
+/GSa0 gs
+120 78 60 242 re
+f
+Q
+1 w
+120 78 60 242 re
+S
+q
+1 0 0 1 131 89 cm
+1 0 0 1 -8 -8 cm
+16 0 0 -16 0 16 cm /Im0 Do
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 150 76 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-14.67 2.484 Td
+(u_ctrl) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 150 322 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-31.014 -8.616 Td
+(control_unit) Tj
+ET
+Q
+190 130 m
+180 130 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 182 129 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(alu_src_a) Tj
+ET
+Q
+190 150 m
+180 150 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 182 149 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(alu_src_b) Tj
+ET
+Q
+190 170 m
+180 170 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 182 169 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(branch) Tj
+ET
+Q
+190 210 m
+180 210 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 182 209 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(jalr) Tj
+ET
+Q
+190 230 m
+180 230 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 182 229 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(jump) Tj
+ET
+Q
+190 250 m
+180 250 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 182 249 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(mem_read) Tj
+ET
+Q
+190 270 m
+180 270 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 182 269 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(mem_write) Tj
+ET
+Q
+190 290 m
+180 290 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 182 289 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(reg_write) Tj
+ET
+Q
+3 w
+190 110 m
+180 110 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 182 109 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(alu_op[1:0]) Tj
+ET
+Q
+190 190 m
+180 190 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 182 189 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(imm_src[2:0]) Tj
+ET
+Q
+110 210 m
+120 210 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 118 209 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-52.26 2.07 Td
+(opcode[6:0]) Tj
+ET
+Q
+190 310 m
+180 310 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 182 309 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(result_src[1:0]) Tj
+ET
+Q
+1 w
+170 130 m
+180 130 l
+S
+170 150 m
+180 150 l
+S
+170 170 m
+180 170 l
+S
+170 210 m
+180 210 l
+S
+170 230 m
+180 230 l
+S
+170 250 m
+180 250 l
+S
+170 270 m
+180 270 l
+S
+170 290 m
+180 290 l
+S
+3 w
+170 110 m
+180 110 l
+S
+170 190 m
+180 190 l
+S
+130 210 m
+120 210 l
+S
+170 310 m
+180 310 l
+S
+q
+0.988 0.988 0.208 rg
+/GSa0 gs
+132 392 m
+132 380 l
+162 392 l
+132 404 l
+h f
+Q
+1 w
+132 392 m
+132 380 l
+162 392 l
+132 404 l
+h S
+q
+0.992 0.992 0.404 rg
+/GSa0 gs
+128 388 m
+128 376 l
+158 388 l
+128 400 l
+h f
+Q
+128 388 m
+128 376 l
+158 388 l
+128 400 l
+h S
+q
+0.996 0.996 0.600 rg
+/GSa0 gs
+124 384 m
+124 372 l
+154 384 l
+124 396 l
+h f
+Q
+124 384 m
+124 372 l
+154 384 l
+124 396 l
+h S
+q
+1.000 1.000 0.800 rg
+/GSa0 gs
+120 380 m
+120 368 l
+150 380 l
+120 392 l
+h f
+Q
+120 380 m
+120 368 l
+150 380 l
+120 392 l
+h S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 122 366 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+0 2.484 Td
+(instr[14:12]_IBUF_inst) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 122 406 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+0 -8.616 Td
+(IBUF) Tj
+ET
+Q
+3 w
+160 380 m
+150 380 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 164 379 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(O) Tj
+ET
+Q
+110 380 m
+120 380 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 118 379 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-2.78 2.07 Td
+(I) Tj
+ET
+Q
+q
+0.875 0.922 0.973 rg
+/GSa0 gs
+590 58 60 102 re
+f
+Q
+1 w
+590 58 60 102 re
+S
+q
+1 0 0 1 601 69 cm
+1 0 0 1 -8 -8 cm
+16 0 0 -16 0 16 cm /Im0 Do
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 620 56 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-25.014 2.484 Td
+(u_branch) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 620 162 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-31.35 -8.616 Td
+(branch_unit) Tj
+ET
+Q
+580 90 m
+590 90 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 588 89 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-30.57 2.07 Td
+(branch) Tj
+ET
+Q
+660 110 m
+650 110 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 652 109 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(branch_taken) Tj
+ET
+Q
+3 w
+580 110 m
+590 110 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 588 109 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-46.7 2.07 Td
+(funct3[2:0]) Tj
+ET
+Q
+580 130 m
+590 130 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 588 129 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-63.93 2.07 Td
+(rs1_data[31:0]) Tj
+ET
+Q
+580 150 m
+590 150 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 588 149 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-63.93 2.07 Td
+(rs2_data[31:0]) Tj
+ET
+Q
+1 w
+600 90 m
+590 90 l
+S
+640 110 m
+650 110 l
+S
+3 w
+600 110 m
+590 110 l
+S
+600 130 m
+590 130 l
+S
+600 150 m
+590 150 l
+S
+q
+0.875 0.922 0.973 rg
+/GSa0 gs
+590 258 60 62 re
+f
+Q
+1 w
+590 258 60 62 re
+S
+q
+1 0 0 1 601 269 cm
+1 0 0 1 -8 -8 cm
+16 0 0 -16 0 16 cm /Im0 Do
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 620 256 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-28.008 2.484 Td
+(u_immgen) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 620 322 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-24.672 -8.616 Td
+(imm_gen) Tj
+ET
+Q
+3 w
+660 290 m
+650 290 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 652 289 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(imm_out[31:0]) Tj
+ET
+Q
+580 290 m
+590 290 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 588 289 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-57.23 2.07 Td
+(imm_src[2:0]) Tj
+ET
+Q
+580 310 m
+590 310 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 588 309 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-43.91 2.07 Td
+(instr[31:0]) Tj
+ET
+Q
+640 290 m
+650 290 l
+S
+600 290 m
+590 290 l
+S
+600 310 m
+590 310 l
+S
+q
+0.875 0.922 0.973 rg
+/GSa0 gs
+950 58 60 142 re
+f
+Q
+1 w
+950 58 60 142 re
+S
+q
+1 0 0 1 961 69 cm
+1 0 0 1 -8 -8 cm
+16 0 0 -16 0 16 cm /Im0 Do
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 980 56 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-27.684 2.484 Td
+(u_next_pc) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 980 202 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-21.012 -8.616 Td
+(next_pc) Tj
+ET
+Q
+940 90 m
+950 90 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 948 89 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-60.59 2.07 Td
+(branch_taken) Tj
+ET
+Q
+940 130 m
+950 130 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 948 129 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-13.33 2.07 Td
+(jalr) Tj
+ET
+Q
+940 150 m
+950 150 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 948 149 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-21.67 2.07 Td
+(jump) Tj
+ET
+Q
+3 w
+940 110 m
+950 110 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 948 109 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-43.9 2.07 Td
+(imm[31:0]) Tj
+ET
+Q
+940 170 m
+950 170 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 948 169 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-35.58 2.07 Td
+(pc[31:0]) Tj
+ET
+Q
+1020 130 m
+1010 130 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1012 129 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(pc_next[31:0]) Tj
+ET
+Q
+1020 150 m
+1010 150 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1012 149 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(pc_plus4[31:0]) Tj
+ET
+Q
+940 190 m
+950 190 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 948 189 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-63.93 2.07 Td
+(rs1_data[31:0]) Tj
+ET
+Q
+1 w
+960 90 m
+950 90 l
+S
+960 130 m
+950 130 l
+S
+960 150 m
+950 150 l
+S
+3 w
+960 110 m
+950 110 l
+S
+960 170 m
+950 170 l
+S
+1000 130 m
+1010 130 l
+S
+1000 150 m
+1010 150 l
+S
+960 190 m
+950 190 l
+S
+q
+0.875 0.922 0.973 rg
+/GSa0 gs
+1290 178 60 122 re
+f
+Q
+1 w
+1290 178 60 122 re
+S
+q
+1 0 0 1 1301 189 cm
+1 0 0 1 -8 -8 cm
+16 0 0 -16 0 16 cm /Im0 Do
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1320 176 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-36.012 2.484 Td
+(u_mux_result) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1320 302 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-14.67 -8.616 Td
+(mux4) Tj
+ET
+Q
+3 w
+1280 210 m
+1290 210 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1288 209 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-36.14 2.07 Td
+(d0[31:0]) Tj
+ET
+Q
+1280 230 m
+1290 230 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1288 229 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-36.14 2.07 Td
+(d1[31:0]) Tj
+ET
+Q
+1280 250 m
+1290 250 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1288 249 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-36.14 2.07 Td
+(d2[31:0]) Tj
+ET
+Q
+1280 270 m
+1290 270 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1288 269 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-36.14 2.07 Td
+(d3[31:0]) Tj
+ET
+Q
+1280 290 m
+1290 290 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1288 289 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-32.24 2.07 Td
+(sel[1:0]) Tj
+ET
+Q
+1360 250 m
+1350 250 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1352 249 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(y[31:0]) Tj
+ET
+Q
+1300 210 m
+1290 210 l
+S
+1300 230 m
+1290 230 l
+S
+1300 250 m
+1290 250 l
+S
+1300 270 m
+1290 270 l
+S
+1300 290 m
+1290 290 l
+S
+1340 250 m
+1350 250 l
+S
+1 w
+1202 330 m
+1218 330 l
+S
+1205 333 m
+1215 333 l
+S
+1208 336 m
+1212 336 l
+S
+q
+0.875 0.922 0.973 rg
+/GSa0 gs
+1610 258 60 162 re
+f
+Q
+1610 258 60 162 re
+S
+q
+1 0 0 1 1621 269 cm
+1 0 0 1 -8 -8 cm
+16 0 0 -16 0 16 cm /Im0 Do
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1640 256 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-23.01 2.484 Td
+(u_regfile) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1640 422 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-16.338 -8.616 Td
+(regfile) Tj
+ET
+Q
+1600 290 m
+1610 290 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1608 289 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-12.22 2.07 Td
+(clk) Tj
+ET
+Q
+1600 350 m
+1610 350 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1608 349 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-41.12 2.07 Td
+(reg_write) Tj
+ET
+Q
+1600 370 m
+1610 370 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1608 369 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-11.11 2.07 Td
+(rst) Tj
+ET
+Q
+3 w
+1600 310 m
+1610 310 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1608 309 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-53.92 2.07 Td
+(rd_addr[4:0]) Tj
+ET
+Q
+1600 330 m
+1610 330 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1608 329 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-58.93 2.07 Td
+(rd_data[31:0]) Tj
+ET
+Q
+1600 390 m
+1610 390 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1608 389 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-58.92 2.07 Td
+(rs1_addr[4:0]) Tj
+ET
+Q
+1680 330 m
+1670 330 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1672 329 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(rs1_data[31:0]) Tj
+ET
+Q
+1600 410 m
+1610 410 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1608 409 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-58.92 2.07 Td
+(rs2_addr[4:0]) Tj
+ET
+Q
+1680 350 m
+1670 350 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1672 349 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(rs2_data[31:0]) Tj
+ET
+Q
+1 w
+1620 290 m
+1610 290 l
+S
+1620 350 m
+1610 350 l
+S
+1620 370 m
+1610 370 l
+S
+3 w
+1620 310 m
+1610 310 l
+S
+1620 330 m
+1610 330 l
+S
+1620 390 m
+1610 390 l
+S
+1660 330 m
+1670 330 l
+S
+1620 410 m
+1610 410 l
+S
+1660 350 m
+1670 350 l
+S
+q
+0.875 0.922 0.973 rg
+/GSa0 gs
+1980 98 60 82 re
+f
+Q
+1 w
+1980 98 60 82 re
+S
+q
+1 0 0 1 1991 109 cm
+1 0 0 1 -8 -8 cm
+16 0 0 -16 0 16 cm /Im0 Do
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2010 96 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-32.676 2.484 Td
+(u_mux_srca) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2010 182 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-14.67 -8.616 Td
+(mux2) Tj
+ET
+Q
+1970 170 m
+1980 170 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1978 169 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-12.78 2.07 Td
+(sel) Tj
+ET
+Q
+3 w
+1970 130 m
+1980 130 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1978 129 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-36.14 2.07 Td
+(d0[31:0]) Tj
+ET
+Q
+1970 150 m
+1980 150 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1978 149 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-36.14 2.07 Td
+(d1[31:0]) Tj
+ET
+Q
+2050 150 m
+2040 150 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2042 149 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(y[31:0]) Tj
+ET
+Q
+1 w
+1990 170 m
+1980 170 l
+S
+3 w
+1990 130 m
+1980 130 l
+S
+1990 150 m
+1980 150 l
+S
+2030 150 m
+2040 150 l
+S
+q
+0.875 0.922 0.973 rg
+/GSa0 gs
+1980 308 60 82 re
+f
+Q
+1 w
+1980 308 60 82 re
+S
+q
+1 0 0 1 1991 319 cm
+1 0 0 1 -8 -8 cm
+16 0 0 -16 0 16 cm /Im0 Do
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2010 306 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-32.676 2.484 Td
+(u_mux_srcb) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2010 392 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-14.67 -8.616 Td
+(mux2) Tj
+ET
+Q
+1970 380 m
+1980 380 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1978 379 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-12.78 2.07 Td
+(sel) Tj
+ET
+Q
+3 w
+1970 340 m
+1980 340 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1978 339 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-36.14 2.07 Td
+(d0[31:0]) Tj
+ET
+Q
+1970 360 m
+1980 360 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1978 359 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-36.14 2.07 Td
+(d1[31:0]) Tj
+ET
+Q
+2050 360 m
+2040 360 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2042 359 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(y[31:0]) Tj
+ET
+Q
+1 w
+1990 380 m
+1980 380 l
+S
+3 w
+1990 340 m
+1980 340 l
+S
+1990 360 m
+1980 360 l
+S
+2030 360 m
+2040 360 l
+S
+q
+0.875 0.922 0.973 rg
+/GSa0 gs
+1980 508 60 102 re
+f
+Q
+1 w
+1980 508 60 102 re
+S
+q
+1 0 0 1 1991 519 cm
+1 0 0 1 -8 -8 cm
+16 0 0 -16 0 16 cm /Im0 Do
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2010 506 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-24.348 2.484 Td
+(u_aludec) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2010 612 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-33.018 -8.616 Td
+(alu_decoder) Tj
+ET
+Q
+1970 580 m
+1980 580 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1978 579 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-38.36 2.07 Td
+(funct7_5) Tj
+ET
+Q
+1970 600 m
+1980 600 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1978 599 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-43.92 2.07 Td
+(opcode_5) Tj
+ET
+Q
+3 w
+2050 560 m
+2040 560 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2042 559 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(alu_ctrl[3:0]) Tj
+ET
+Q
+1970 540 m
+1980 540 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1978 539 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-49.48 2.07 Td
+(alu_op[1:0]) Tj
+ET
+Q
+1970 560 m
+1980 560 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1978 559 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-46.7 2.07 Td
+(funct3[2:0]) Tj
+ET
+Q
+1 w
+1990 580 m
+1980 580 l
+S
+1990 600 m
+1980 600 l
+S
+3 w
+2030 560 m
+2040 560 l
+S
+1990 540 m
+1980 540 l
+S
+1990 560 m
+1980 560 l
+S
+q
+0.875 0.922 0.973 rg
+/GSa0 gs
+2370 158 60 82 re
+f
+Q
+1 w
+2370 158 60 82 re
+S
+q
+1 0 0 1 2381 169 cm
+1 0 0 1 -8 -8 cm
+16 0 0 -16 0 16 cm /Im0 Do
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2400 156 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-13.008 2.484 Td
+(u_pc) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2400 242 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-18.342 -8.616 Td
+(pc_reg) Tj
+ET
+Q
+2360 190 m
+2370 190 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2368 189 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-12.22 2.07 Td
+(clk) Tj
+ET
+Q
+2360 230 m
+2370 230 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2368 229 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-11.11 2.07 Td
+(rst) Tj
+ET
+Q
+3 w
+2440 210 m
+2430 210 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2432 209 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(pc[31:0]) Tj
+ET
+Q
+2360 210 m
+2370 210 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2368 209 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-60.04 2.07 Td
+(pc_next[31:0]) Tj
+ET
+Q
+1 w
+2380 190 m
+2370 190 l
+S
+2380 230 m
+2370 230 l
+S
+3 w
+2420 210 m
+2430 210 l
+S
+2380 210 m
+2370 210 l
+S
+q
+0.875 0.922 0.973 rg
+/GSa0 gs
+2370 288 60 82 re
+f
+Q
+1 w
+2370 288 60 82 re
+S
+q
+1 0 0 1 2381 299 cm
+1 0 0 1 -8 -8 cm
+16 0 0 -16 0 16 cm /Im0 Do
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2400 286 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-14.676 2.484 Td
+(u_alu) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2400 372 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-8.004 -8.616 Td
+(alu) Tj
+ET
+Q
+3 w
+2360 320 m
+2370 320 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2368 319 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-30.58 2.07 Td
+(a[31:0]) Tj
+ET
+Q
+2360 340 m
+2370 340 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2368 339 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-51.69 2.07 Td
+(alu_ctrl[3:0]) Tj
+ET
+Q
+2360 360 m
+2370 360 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2368 359 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-30.58 2.07 Td
+(b[31:0]) Tj
+ET
+Q
+2440 340 m
+2430 340 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2432 339 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(result[31:0]) Tj
+ET
+Q
+2380 320 m
+2370 320 l
+S
+2380 340 m
+2370 340 l
+S
+2380 360 m
+2370 360 l
+S
+2420 340 m
+2430 340 l
+S
+q
+0.875 0.922 0.973 rg
+/GSa0 gs
+2370 448 60 122 re
+f
+Q
+1 w
+2370 448 60 122 re
+S
+q
+1 0 0 1 2381 459 cm
+1 0 0 1 -8 -8 cm
+16 0 0 -16 0 16 cm /Im0 Do
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2400 446 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-14.34 2.484 Td
+(u_lsu) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2400 572 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+-7.668 -8.616 Td
+(lsu) Tj
+ET
+Q
+2360 540 m
+2370 540 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2368 539 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-48.89 2.07 Td
+(mem_write) Tj
+ET
+Q
+3 w
+2360 480 m
+2370 480 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2368 479 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-57.81 2.07 Td
+(addr_lsb[1:0]) Tj
+ET
+Q
+2360 500 m
+2370 500 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2368 499 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-46.7 2.07 Td
+(funct3[2:0]) Tj
+ET
+Q
+2440 500 m
+2430 500 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2432 499 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(load_data[31:0]) Tj
+ET
+Q
+2360 520 m
+2370 520 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2368 519 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-75.59 2.07 Td
+(mem_rdata[31:0]) Tj
+ET
+Q
+2440 520 m
+2430 520 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2432 519 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(mem_wdata[31:0]) Tj
+ET
+Q
+2360 560 m
+2370 560 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2368 559 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-72.27 2.07 Td
+(store_data[31:0]) Tj
+ET
+Q
+2440 540 m
+2430 540 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2432 539 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(wstrb[3:0]) Tj
+ET
+Q
+1 w
+2380 540 m
+2370 540 l
+S
+3 w
+2380 480 m
+2370 480 l
+S
+2380 500 m
+2370 500 l
+S
+2420 500 m
+2430 500 l
+S
+2380 520 m
+2370 520 l
+S
+2420 520 m
+2430 520 l
+S
+2380 560 m
+2370 560 l
+S
+2420 540 m
+2430 540 l
+S
+q
+0.988 0.988 0.208 rg
+/GSa0 gs
+2382 642 m
+2382 630 l
+2412 642 l
+2382 654 l
+h f
+Q
+1 w
+2382 642 m
+2382 630 l
+2412 642 l
+2382 654 l
+h S
+q
+0.992 0.992 0.404 rg
+/GSa0 gs
+2378 638 m
+2378 626 l
+2408 638 l
+2378 650 l
+h f
+Q
+2378 638 m
+2378 626 l
+2408 638 l
+2378 650 l
+h S
+q
+0.996 0.996 0.600 rg
+/GSa0 gs
+2374 634 m
+2374 622 l
+2404 634 l
+2374 646 l
+h f
+Q
+2374 634 m
+2374 622 l
+2404 634 l
+2374 646 l
+h S
+q
+1.000 1.000 0.800 rg
+/GSa0 gs
+2370 630 m
+2370 618 l
+2400 630 l
+2370 642 l
+h f
+Q
+2370 630 m
+2370 618 l
+2400 630 l
+2370 642 l
+h S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2372 616 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+0 2.484 Td
+(funct3[2:0]_OBUF_inst) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2372 656 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+0 -8.616 Td
+(OBUF) Tj
+ET
+Q
+3 w
+2410 630 m
+2400 630 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2414 629 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+0 2.07 Td
+(O) Tj
+ET
+Q
+2360 630 m
+2370 630 l
+S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2368 629 cm
+BT
+/F1 10 Tf
+1 0 0 -1 0 0 Tm
+-2.78 2.07 Td
+(I) Tj
+ET
+Q
+2580 70 m
+2580 63 l
+2594 63 l
+2601 70 l
+2594 77 l
+2580 77 l
+h S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2605 70 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+0 -4.308 Td
+(pc[31:0]) Tj
+ET
+Q
+2580 340 m
+2580 333 l
+2594 333 l
+2601 340 l
+2594 347 l
+2580 347 l
+h S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2605 340 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+0 -4.308 Td
+(alu_result[31:0]) Tj
+ET
+Q
+2580 520 m
+2580 513 l
+2594 513 l
+2601 520 l
+2594 527 l
+2580 527 l
+h S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2605 520 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+0 -4.308 Td
+(mem_wdata[31:0]) Tj
+ET
+Q
+2580 540 m
+2580 533 l
+2594 533 l
+2601 540 l
+2594 547 l
+2580 547 l
+h S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2605 540 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+0 -4.308 Td
+(wstrb[3:0]) Tj
+ET
+Q
+2580 630 m
+2580 623 l
+2594 623 l
+2601 630 l
+2594 637 l
+2580 637 l
+h S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2605 630 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+0 -4.308 Td
+(funct3[2:0]) Tj
+ET
+Q
+1 w
+2580 690 m
+2580 683 l
+2594 683 l
+2601 690 l
+2594 697 l
+2580 697 l
+h S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2605 690 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+0 -4.308 Td
+(mem_write) Tj
+ET
+Q
+2580 710 m
+2580 703 l
+2594 703 l
+2601 710 l
+2594 717 l
+2580 717 l
+h S
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2605 710 cm
+BT
+/F1 12 Tf
+1 0 0 -1 0 0 Tm
+0 -4.308 Td
+(mem_read) Tj
+ET
+Q
+0.098 0.706 0.000 RG
+1280 270 m
+1210 270 l
+1210 330 l
+S
+3 w
+0.000 0.502 0.000 RG
+2050 150 m
+2220 150 l
+2220 320 l
+2360 320 l
+S
+2050 360 m
+2360 360 l
+S
+2050 560 m
+2140 560 l
+2140 340 l
+2360 340 l
+S
+190 110 m
+360 110 l
+360 540 l
+1970 540 l
+S
+1280 210 m
+1170 210 l
+1170 510 l
+1860 510 l
+1860 440 l
+2240 440 l
+S
+q
+0.000 0.502 0.000 rg
+/GSa0 gs
+2237 437 7 7 re
+f
+Q
+2240 483 m
+2240 400 l
+2560 400 l
+2560 340 l
+2440 340 l
+S
+2560 340 m
+2580 340 l
+S
+q
+0.000 0.502 0.000 rg
+/GSa0 gs
+2557 337 7 7 re
+f
+Q
+2240 480 m
+2360 480 l
+S
+0.000 0.000 0.000 RG
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+2239 475 m
+2239 485 l
+2250 480 l
+f
+Q
+0.000 0.502 0.000 RG
+2410 630 m
+2580 630 l
+S
+940 110 m
+800 110 l
+800 470 l
+1840 470 l
+1840 360 l
+1970 360 l
+S
+660 290 m
+800 290 l
+S
+q
+0.000 0.502 0.000 rg
+/GSa0 gs
+797 287 7 7 re
+f
+Q
+190 190 m
+420 190 l
+420 290 l
+580 290 l
+S
+580 110 m
+380 110 l
+380 560 l
+1880 560 l
+S
+q
+0.000 0.502 0.000 rg
+/GSa0 gs
+1877 557 7 7 re
+f
+Q
+0.000 0.000 0.000 RG
+380 305 m
+385 310 l
+S
+0.098 0.706 0.000 RG
+385 310 m
+580 310 l
+S
+0.000 0.502 0.000 RG
+160 380 m
+380 380 l
+S
+q
+0.000 0.502 0.000 rg
+/GSa0 gs
+377 377 7 7 re
+f
+Q
+1970 560 m
+1880 560 l
+1880 460 l
+2220 460 l
+2220 630 l
+2360 630 l
+S
+2220 500 m
+2360 500 l
+S
+q
+0.000 0.502 0.000 rg
+/GSa0 gs
+2217 497 7 7 re
+f
+Q
+20 207 m
+20 440 l
+420 440 l
+420 315 l
+S
+0.000 0.000 0.000 RG
+420 315 m
+425 310 l
+S
+0.098 0.706 0.000 RG
+425 310 m
+580 310 l
+S
+0.000 0.502 0.000 RG
+420 410 m
+1500 410 l
+S
+1500 410 m
+1600 410 l
+S
+1840 577 m
+1840 603 l
+S
+0 210 m
+20 210 l
+S
+20 210 m
+110 210 l
+S
+20 380 m
+110 380 l
+S
+q
+0.000 0.502 0.000 rg
+/GSa0 gs
+417 407 7 7 re
+f
+Q
+1500 307 m
+1500 580 l
+1840 580 l
+S
+1500 310 m
+1600 310 l
+S
+1500 390 m
+1600 390 l
+S
+1 w
+0.098 0.706 0.000 RG
+1840 580 m
+1970 580 l
+S
+1840 600 m
+1970 600 l
+S
+3 w
+0.000 0.000 0.000 RG
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1499 305 m
+1499 315 l
+1510 310 l
+f
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1499 385 m
+1499 395 l
+1510 390 l
+f
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1499 405 m
+1499 415 l
+1510 410 l
+f
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+19 205 m
+19 215 l
+30 210 l
+f
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+19 375 m
+19 385 l
+30 380 l
+f
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1839 575 m
+1839 585 l
+1850 580 l
+f
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1839 595 m
+1839 605 l
+1850 600 l
+f
+Q
+0.000 0.502 0.000 RG
+1280 230 m
+1190 230 l
+1190 490 l
+1780 490 l
+1780 420 l
+2560 420 l
+2560 500 l
+2440 500 l
+S
+0 680 m
+2160 680 l
+2160 520 l
+2360 520 l
+S
+2440 520 m
+2580 520 l
+S
+940 170 m
+840 170 l
+840 230 l
+1150 230 l
+1150 150 l
+1820 150 l
+S
+q
+0.000 0.502 0.000 rg
+/GSa0 gs
+1817 147 7 7 re
+f
+Q
+1970 150 m
+1820 150 l
+1820 70 l
+2560 70 l
+2560 210 l
+2440 210 l
+S
+2560 70 m
+2580 70 l
+S
+q
+0.000 0.502 0.000 rg
+/GSa0 gs
+2557 67 7 7 re
+f
+Q
+1020 130 m
+1780 130 l
+1780 50 l
+2240 50 l
+2240 210 l
+2360 210 l
+S
+1020 150 m
+1130 150 l
+1130 250 l
+1280 250 l
+S
+190 310 m
+340 310 l
+340 350 l
+1130 350 l
+1130 290 l
+1280 290 l
+S
+580 130 m
+460 130 l
+460 190 l
+760 190 l
+760 330 l
+1150 330 l
+1150 350 l
+1420 350 l
+1420 190 l
+1800 190 l
+S
+q
+0.000 0.502 0.000 rg
+/GSa0 gs
+1797 187 7 7 re
+f
+Q
+760 190 m
+940 190 l
+S
+q
+0.000 0.502 0.000 rg
+/GSa0 gs
+757 187 7 7 re
+f
+Q
+1680 330 m
+1800 330 l
+1800 130 l
+1970 130 l
+S
+580 150 m
+480 150 l
+480 450 l
+1820 450 l
+S
+q
+0.000 0.502 0.000 rg
+/GSa0 gs
+1817 347 7 7 re
+f
+Q
+q
+0.000 0.502 0.000 rg
+/GSa0 gs
+1817 447 7 7 re
+f
+Q
+1970 340 m
+1820 340 l
+1820 480 l
+2180 480 l
+2180 560 l
+2360 560 l
+S
+1680 350 m
+1820 350 l
+S
+1360 250 m
+1460 250 l
+1460 330 l
+1600 330 l
+S
+2440 540 m
+2580 540 l
+S
+1 w
+0.098 0.706 0.000 RG
+190 130 m
+320 130 l
+320 30 l
+1840 30 l
+1840 170 l
+1970 170 l
+S
+190 150 m
+300 150 l
+300 10 l
+1880 10 l
+1880 380 l
+1970 380 l
+S
+190 170 m
+340 170 l
+340 90 l
+580 90 l
+S
+660 110 m
+780 110 l
+780 90 l
+940 90 l
+S
+0 460 m
+440 460 l
+440 390 l
+1440 390 l
+1440 210 l
+2140 210 l
+2140 190 l
+2360 190 l
+S
+1440 290 m
+1600 290 l
+S
+q
+0.098 0.706 0.000 rg
+/GSa0 gs
+1438 288 5 5 re
+f
+Q
+190 210 m
+780 210 l
+780 130 l
+940 130 l
+S
+190 230 m
+820 230 l
+820 150 l
+940 150 l
+S
+190 250 m
+320 250 l
+320 660 l
+2140 660 l
+2140 710 l
+2580 710 l
+S
+190 270 m
+300 270 l
+300 640 l
+2200 640 l
+S
+q
+0.098 0.706 0.000 rg
+/GSa0 gs
+2198 638 5 5 re
+f
+Q
+2360 540 m
+2200 540 l
+2200 690 l
+2580 690 l
+S
+190 290 m
+400 290 l
+400 370 l
+1460 370 l
+1460 350 l
+1600 350 l
+S
+0 480 m
+460 480 l
+460 430 l
+1480 430 l
+1480 230 l
+2360 230 l
+S
+1480 370 m
+1600 370 l
+S
+q
+0.098 0.706 0.000 rg
+/GSa0 gs
+1478 368 5 5 re
+f
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 2246 479 cm
+BT
+/F1 8 Tf
+1 0 0 -1 0 0 Tm
+0 1.656 Td
+(1:0) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 26 209 cm
+BT
+/F1 8 Tf
+1 0 0 -1 0 0 Tm
+0 1.656 Td
+(6:0) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 26 379 cm
+BT
+/F1 8 Tf
+1 0 0 -1 0 0 Tm
+0 1.656 Td
+(...) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 425 311 cm
+BT
+/F1 8 Tf
+1 0 0 -1 0 0 Tm
+0 -5.744 Td
+(...) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1506 309 cm
+BT
+/F1 8 Tf
+1 0 0 -1 0 0 Tm
+0 1.656 Td
+(...) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1506 389 cm
+BT
+/F1 8 Tf
+1 0 0 -1 0 0 Tm
+0 1.656 Td
+(...) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1506 409 cm
+BT
+/F1 8 Tf
+1 0 0 -1 0 0 Tm
+0 1.656 Td
+(...) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1846 579 cm
+BT
+/F1 8 Tf
+1 0 0 -1 0 0 Tm
+0 1.656 Td
+(30) Tj
+ET
+Q
+q
+0.000 0.000 0.000 rg
+/GSa0 gs
+1 0 0 1 1846 599 cm
+BT
+/F1 8 Tf
+1 0 0 -1 0 0 Tm
+0 1.656 Td
+(5) Tj
+ET
+Q
+endstream
+endobj
+3 0 obj
+<<
+  /Type    /Pages
+  /Kids
+  [
+  10 0 R
+  ]
+  /Count   1
+  /ProcSet [ /PDF /Text /ImageB /ImageC ]
+>>
+endobj
+6 0 obj
+<<
+  /GS << /Type /ExtGState
+         /LC    0
+         /LJ    0
+         /ML    4.0
+         /ca    1.0
+         /CA    1.0
+         /AIS   false
+         /SMask /None
+  >>
+  /GSa0 << /Type /ExtGState /ca 1 >>
+  /GSA0 << /Type /ExtGState /CA 1 >>
+>>
+endobj
+15 0 obj
+<<
+  /Title  (funct3[2:0]_OBUF_inst OBUF)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 509 337 535 350]
+  /Parent 14 0 R
+  /Next   16 0 R
+>>
+endobj
+16 0 obj
+<<
+  /Title  (instr[14:12]_IBUF_inst IBUF)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 79 385 104 398]
+  /Parent 14 0 R
+  /Prev   15 0 R
+  /Next   17 0 R
+>>
+endobj
+17 0 obj
+<<
+  /Title  (u_alu alu)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 501 392 533 413]
+  /Parent 14 0 R
+  /Prev   16 0 R
+  /Next   18 0 R
+>>
+endobj
+18 0 obj
+<<
+  /Title  (u_aludec alu_decoder)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 427 346 458 371]
+  /Parent 14 0 R
+  /Prev   17 0 R
+  /Next   19 0 R
+>>
+endobj
+19 0 obj
+<<
+  /Title  (u_branch branch_unit)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 159 432 194 457]
+  /Parent 14 0 R
+  /Prev   18 0 R
+  /Next   20 0 R
+>>
+endobj
+20 0 obj
+<<
+  /Title  (u_ctrl control_unit)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 71 401 105 453]
+  /Parent 14 0 R
+  /Prev   19 0 R
+  /Next   21 0 R
+>>
+endobj
+21 0 obj
+<<
+  /Title  (u_immgen imm_gen)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 160 401 195 419]
+  /Parent 14 0 R
+  /Prev   20 0 R
+  /Next   22 0 R
+>>
+endobj
+22 0 obj
+<<
+  /Title  (u_lsu lsu)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 497 353 538 383]
+  /Parent 14 0 R
+  /Prev   21 0 R
+  /Next   23 0 R
+>>
+endobj
+23 0 obj
+<<
+  /Title  (u_mux_result mux4)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 298 405 323 434]
+  /Parent 14 0 R
+  /Prev   22 0 R
+  /Next   24 0 R
+>>
+endobj
+24 0 obj
+<<
+  /Title  (u_mux_srca mux2)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 430 428 454 449]
+  /Parent 14 0 R
+  /Prev   23 0 R
+  /Next   25 0 R
+>>
+endobj
+25 0 obj
+<<
+  /Title  (u_mux_srcb mux2)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 430 388 454 409]
+  /Parent 14 0 R
+  /Prev   24 0 R
+  /Next   26 0 R
+>>
+endobj
+26 0 obj
+<<
+  /Title  (u_next_pc next_pc)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 228 424 264 457]
+  /Parent 14 0 R
+  /Prev   25 0 R
+  /Next   27 0 R
+>>
+endobj
+27 0 obj
+<<
+  /Title  (u_pc pc_reg)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 500 417 530 438]
+  /Parent 14 0 R
+  /Prev   26 0 R
+  /Next   28 0 R
+>>
+endobj
+28 0 obj
+<<
+  /Title  (u_regfile regfile)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 355 382 390 419]
+  /Parent 14 0 R
+  /Prev   27 0 R
+>>
+endobj
+14 0 obj
+<<
+  /Title  (instances)
+  /C      [0.0 0.4 0.0]
+  /F      1
+  /Parent 13 0 R
+  /First  15 0 R
+  /Last   28 0 R
+  /Count  14
+  /Next   29 0 R
+>>
+endobj
+30 0 obj
+<<
+  /Title  (clk input)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 51 376 59 379]
+  /Parent 29 0 R
+  /Next   31 0 R
+>>
+endobj
+31 0 obj
+<<
+  /Title  (mem_read output)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 551 328 567 331]
+  /Parent 29 0 R
+  /Prev   30 0 R
+  /Next   32 0 R
+>>
+endobj
+32 0 obj
+<<
+  /Title  (mem_write output)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 551 332 567 335]
+  /Parent 29 0 R
+  /Prev   31 0 R
+  /Next   33 0 R
+>>
+endobj
+33 0 obj
+<<
+  /Title  (rst input)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 51 372 59 375]
+  /Parent 29 0 R
+  /Prev   32 0 R
+>>
+endobj
+29 0 obj
+<<
+  /Title  (ports)
+  /C      [0.0 0.4 0.0]
+  /F      1
+  /Parent 13 0 R
+  /First  30 0 R
+  /Last   33 0 R
+  /Count  4
+  /Prev   14 0 R
+  /Next   34 0 R
+>>
+endobj
+35 0 obj
+<<
+  /Title  (alu_result output)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 551 398 572 402]
+  /Parent 34 0 R
+  /Next   36 0 R
+>>
+endobj
+36 0 obj
+<<
+  /Title  (funct3 output)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 551 343 567 347]
+  /Parent 34 0 R
+  /Prev   35 0 R
+  /Next   37 0 R
+>>
+endobj
+37 0 obj
+<<
+  /Title  (instr input)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 44 423 59 427]
+  /Parent 34 0 R
+  /Prev   36 0 R
+  /Next   38 0 R
+>>
+endobj
+38 0 obj
+<<
+  /Title  (mem_rdata input)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 36 333 59 337]
+  /Parent 34 0 R
+  /Prev   37 0 R
+  /Next   39 0 R
+>>
+endobj
+39 0 obj
+<<
+  /Title  (mem_wdata output)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 551 364 574 368]
+  /Parent 34 0 R
+  /Prev   38 0 R
+  /Next   40 0 R
+>>
+endobj
+40 0 obj
+<<
+  /Title  (pc output)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 551 450 564 454]
+  /Parent 34 0 R
+  /Prev   39 0 R
+  /Next   41 0 R
+>>
+endobj
+41 0 obj
+<<
+  /Title  (wstrb output)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 551 360 566 364]
+  /Parent 34 0 R
+  /Prev   40 0 R
+>>
+endobj
+34 0 obj
+<<
+  /Title  (portBuses)
+  /C      [0.0 0.4 0.0]
+  /F      1
+  /Parent 13 0 R
+  /First  35 0 R
+  /Last   41 0 R
+  /Count  7
+  /Prev   29 0 R
+  /Next   42 0 R
+>>
+endobj
+43 0 obj
+<<
+  /Title  (<const0>)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 289 402 303 414]
+  /Parent 42 0 R
+  /Next   44 0 R
+>>
+endobj
+44 0 obj
+<<
+  /Title  (alu_src_a)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 94 433 435 460]
+  /Parent 42 0 R
+  /Prev   43 0 R
+  /Next   45 0 R
+>>
+endobj
+45 0 obj
+<<
+  /Title  (alu_src_b)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 94 392 435 464]
+  /Parent 42 0 R
+  /Prev   44 0 R
+  /Next   46 0 R
+>>
+endobj
+46 0 obj
+<<
+  /Title  (branch)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 94 433 169 448]
+  /Parent 42 0 R
+  /Prev   45 0 R
+  /Next   47 0 R
+>>
+endobj
+47 0 obj
+<<
+  /Title  (branch_taken)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 184 444 238 448]
+  /Parent 42 0 R
+  /Prev   46 0 R
+  /Next   48 0 R
+>>
+endobj
+48 0 obj
+<<
+  /Title  (clk)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 58 377 510 429]
+  /Parent 42 0 R
+  /Prev   47 0 R
+  /Next   49 0 R
+>>
+endobj
+49 0 obj
+<<
+  /Title  (jalr)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 94 425 238 441]
+  /Parent 42 0 R
+  /Prev   48 0 R
+  /Next   50 0 R
+>>
+endobj
+50 0 obj
+<<
+  /Title  (jump)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 94 421 238 437]
+  /Parent 42 0 R
+  /Prev   49 0 R
+  /Next   51 0 R
+>>
+endobj
+51 0 obj
+<<
+  /Title  (mem_read)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 94 329 552 418]
+  /Parent 42 0 R
+  /Prev   50 0 R
+  /Next   52 0 R
+>>
+endobj
+52 0 obj
+<<
+  /Title  (mem_write)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 94 333 552 414]
+  /Parent 42 0 R
+  /Prev   51 0 R
+  /Next   53 0 R
+>>
+endobj
+53 0 obj
+<<
+  /Title  (reg_write)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 94 394 364 410]
+  /Parent 42 0 R
+  /Prev   52 0 R
+  /Next   54 0 R
+>>
+endobj
+54 0 obj
+<<
+  /Title  (rst)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 58 373 510 421]
+  /Parent 42 0 R
+  /Prev   53 0 R
+>>
+endobj
+42 0 obj
+<<
+  /Title  (nets)
+  /C      [0.0 0.4 0.0]
+  /F      1
+  /Parent 13 0 R
+  /First  43 0 R
+  /Last   54 0 R
+  /Count  12
+  /Prev   34 0 R
+  /Next   55 0 R
+>>
+endobj
+56 0 obj
+<<
+  /Title  (@alu_a)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 450 404 510 437]
+  /Parent 55 0 R
+  /Next   57 0 R
+>>
+endobj
+57 0 obj
+<<
+  /Title  (@alu_b)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 450 396 509 396]
+  /Parent 55 0 R
+  /Prev   56 0 R
+  /Next   58 0 R
+>>
+endobj
+58 0 obj
+<<
+  /Title  (@alu_ctrl)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 450 358 510 401]
+  /Parent 55 0 R
+  /Prev   57 0 R
+  /Next   59 0 R
+>>
+endobj
+59 0 obj
+<<
+  /Title  (@alu_op)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 94 361 435 445]
+  /Parent 55 0 R
+  /Prev   58 0 R
+  /Next   60 0 R
+>>
+endobj
+60 0 obj
+<<
+  /Title  (@alu_result)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 281 367 552 426]
+  /Parent 55 0 R
+  /Prev   59 0 R
+  /Next   61 0 R
+>>
+endobj
+61 0 obj
+<<
+  /Title  (@alu_result)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 488 374 490 375]
+  /Parent 55 0 R
+  /Prev   60 0 R
+  /Next   62 0 R
+>>
+endobj
+62 0 obj
+<<
+  /Title  (@funct3)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 519 345 552 345]
+  /Parent 55 0 R
+  /Prev   61 0 R
+  /Next   63 0 R
+>>
+endobj
+63 0 obj
+<<
+  /Title  (@imm)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 184 375 435 445]
+  /Parent 55 0 R
+  /Prev   62 0 R
+  /Next   64 0 R
+>>
+endobj
+64 0 obj
+<<
+  /Title  (@imm_src)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 94 409 170 430]
+  /Parent 55 0 R
+  /Prev   63 0 R
+  /Next   65 0 R
+>>
+endobj
+65 0 obj
+<<
+  /Title  (@instr_IBUF)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 89 344 510 445]
+  /Parent 55 0 R
+  /Prev   64 0 R
+  /Next   66 0 R
+>>
+endobj
+66 0 obj
+<<
+  /Title  (@instr_IBUF,instr)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 63 351 413 427]
+  /Parent 55 0 R
+  /Prev   65 0 R
+  /Next   67 0 R
+>>
+endobj
+67 0 obj
+<<
+  /Title  (@instr_IBUF,instr)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 58 349 435 427]
+  /Parent 55 0 R
+  /Prev   66 0 R
+  /Next   68 0 R
+>>
+endobj
+68 0 obj
+<<
+  /Title  (@load_data)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 285 369 548 422]
+  /Parent 55 0 R
+  /Prev   67 0 R
+  /Next   69 0 R
+>>
+endobj
+69 0 obj
+<<
+  /Title  (@mem_rdata)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 58 335 510 366]
+  /Parent 55 0 R
+  /Prev   68 0 R
+  /Next   70 0 R
+>>
+endobj
+70 0 obj
+<<
+  /Title  (@mem_wdata)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 525 366 552 366]
+  /Parent 55 0 R
+  /Prev   69 0 R
+  /Next   71 0 R
+>>
+endobj
+71 0 obj
+<<
+  /Title  (@pc)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 218 421 552 452]
+  /Parent 55 0 R
+  /Prev   70 0 R
+  /Next   72 0 R
+>>
+endobj
+72 0 obj
+<<
+  /Title  (@pc_next)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 253 425 510 456]
+  /Parent 55 0 R
+  /Prev   71 0 R
+  /Next   73 0 R
+>>
+endobj
+73 0 obj
+<<
+  /Title  (@pc_plus4)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 253 417 304 437]
+  /Parent 55 0 R
+  /Prev   72 0 R
+  /Next   74 0 R
+>>
+endobj
+74 0 obj
+<<
+  /Title  (@result_src)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 94 398 304 410]
+  /Parent 55 0 R
+  /Prev   73 0 R
+  /Next   75 0 R
+>>
+endobj
+75 0 obj
+<<
+  /Title  (@rs1_data)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 146 398 435 441]
+  /Parent 55 0 R
+  /Prev   74 0 R
+  /Next   76 0 R
+>>
+endobj
+76 0 obj
+<<
+  /Title  (@rs2_data)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 150 358 510 437]
+  /Parent 55 0 R
+  /Prev   75 0 R
+  /Next   77 0 R
+>>
+endobj
+77 0 obj
+<<
+  /Title  (@wb_data)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 318 402 365 418]
+  /Parent 55 0 R
+  /Prev   76 0 R
+  /Next   78 0 R
+>>
+endobj
+78 0 obj
+<<
+  /Title  (@wstrb)
+  /C      [0.0 0.0 0.4]
+  /Dest   [10 0 R /FitR 525 362 552 362]
+  /Parent 55 0 R
+  /Prev   77 0 R
+>>
+endobj
+55 0 obj
+<<
+  /Title  (netBundles)
+  /C      [0.0 0.4 0.0]
+  /F      1
+  /Parent 13 0 R
+  /First  56 0 R
+  /Last   78 0 R
+  /Count  23
+  /Prev   42 0 R
+>>
+endobj
+13 0 obj
+<<
+  /Title  (Nlview page 1)
+  /C      [0.4 0.0 0.0]
+  /Dest   [10 0 R /Fit]
+  /Parent 7 0 R
+  /First  14 0 R
+  /Last   55 0 R
+  /Count  5
+>>
+endobj
+8 0 obj
+<<
+>>
+endobj
+9 0 obj
+<<
+  /Im0 12 0 R
+>>
+endobj
+79 0 obj
+<<
+  /Type /XObject
+  /Subtype /Image
+  /ColorSpace /DeviceGray
+  /BitsPerComponent 8
+  /Width 44
+  /Height 44
+  /Length 1936
+>>
+stream
+                                                                                                  3333333333333333333333333'              ~ŞÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÀc         ?êÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÌ       9ùÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿŞ     äÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ±     rÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ3    Ïÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ    öÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿº   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÏ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÒ   	ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÌ    ğÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ´    ½ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ~    Zÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿù!    Ìÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ      çÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿº       Àÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ“          H¥ÌùÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿíÌ0                                                 endstream
+endobj
+12 0 obj
+<<
+  /Type /XObject
+  /Subtype /Image
+  /ColorSpace /DeviceRGB
+  /BitsPerComponent 8
+  /Width 44
+  /Height 44
+  /SMask 79 0 R
+  /Length 5808
+>>
+stream
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚2N‚ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿendstream
+endobj
+7 0 obj
+<<
+  /Type  /Outline
+  /First 13 0 R
+  /Last  13 0 R
+  /Count 1
+>>
+endobj
+xref
+0 80
+0000000000 65535 f 
+0000000009 00000 n 
+0000000212 00000 n 
+0000026638 00000 n 
+0000000362 00000 n 
+0000000489 00000 n 
+0000026757 00000 n 
+0000045700 00000 n 
+0000037561 00000 n 
+0000037582 00000 n 
+0000000699 00000 n 
+0000000840 00000 n 
+0000039715 00000 n 
+0000037403 00000 n 
+0000029339 00000 n 
+0000027023 00000 n 
+0000027183 00000 n 
+0000027360 00000 n 
+0000027520 00000 n 
+0000027691 00000 n 
+0000027862 00000 n 
+0000028031 00000 n 
+0000028198 00000 n 
+0000028358 00000 n 
+0000028526 00000 n 
+0000028692 00000 n 
+0000028858 00000 n 
+0000029026 00000 n 
+0000029188 00000 n 
+0000030115 00000 n 
+0000029500 00000 n 
+0000029641 00000 n 
+0000029807 00000 n 
+0000029974 00000 n 
+0000031400 00000 n 
+0000030288 00000 n 
+0000030439 00000 n 
+0000030603 00000 n 
+0000030763 00000 n 
+0000030927 00000 n 
+0000031094 00000 n 
+0000031254 00000 n 
+0000033429 00000 n 
+0000031577 00000 n 
+0000031719 00000 n 
+0000031878 00000 n 
+0000032037 00000 n 
+0000032193 00000 n 
+0000032356 00000 n 
+0000032509 00000 n 
+0000032663 00000 n 
+0000032817 00000 n 
+0000032975 00000 n 
+0000033134 00000 n 
+0000033293 00000 n 
+0000037241 00000 n 
+0000033602 00000 n 
+0000033742 00000 n 
+0000033899 00000 n 
+0000034059 00000 n 
+0000034216 00000 n 
+0000034378 00000 n 
+0000034540 00000 n 
+0000034698 00000 n 
+0000034853 00000 n 
+0000035011 00000 n 
+0000035172 00000 n 
+0000035339 00000 n 
+0000035506 00000 n 
+0000035667 00000 n 
+0000035827 00000 n 
+0000035988 00000 n 
+0000036142 00000 n 
+0000036301 00000 n 
+0000036461 00000 n 
+0000036622 00000 n 
+0000036782 00000 n 
+0000036942 00000 n 
+0000037101 00000 n 
+0000037617 00000 n 
+trailer
+<<
+  /Size 80
+  /Info 1 0 R
+  /Root 2 0 R
+>>
+startxref
+45782
+%%EOF
