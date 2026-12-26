@@ -1,6 +1,14 @@
-# Single-Cycle RV32I RISC-V Processor
+<img width="1897" height="512" alt="image" src="https://github.com/user-attachments/assets/43b0c382-9031-475c-8158-1987621cf47d" /># Single-Cycle RV32I RISC-V Processor
 
 A 32-bit single-cycle RISC-V processor (RV32I) written in Verilog, with a Harvard memory split, a byte-aligned load/store unit, unit testbenches, a small Python assembler, and four end-to-end verification programs.
+
+<img width="945" height="413" alt="Screenshot 2026-12-26 101454" src="https://github.com/user-attachments/assets/a4ebac5d-c1f8-4386-8215-fdff0fb9b5ce" />
+
+> [!NOTE] : rv32i_top rtl schematic shown in the above image is more clear to view in the 'schematic_top.pdf' file of repo. schematic_top.sch file is also present.
+
+<img width="1897" height="512" alt="Screenshot 2026-12-26 102257" src="https://github.com/user-attachments/assets/f0b5240c-53f5-4d44-8748-be8647f86b1c" />
+
+> [!NOTE] : rv32i_core rtl schematic shown in the above image is more clear to view in the 'schematic_core.pdf' file of repo. schematic_core.sch file is also present.
 
 ## Specifications
 
